@@ -1,0 +1,17 @@
+# Python virtual environment and caches (made by install.sh / install.bat)
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+
+# Remembers a custom --venv location on this machine
+.phonebook-venv
+
+# Phonebook databases (keep real data out of the repository)
+*.db
+*.db-wal
+*.db-shm
+*.db-journal

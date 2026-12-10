@@ -1,0 +1,3 @@
+# Qt for Python (widgets + SVG icons). pip picks the newest release built for your
+# system: Python 3.10+ and glibc 2.34+ get the latest Qt 6, older systems an earlier Qt 6.
+PySide6-Essentials>=6.5

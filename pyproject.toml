@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phonebook-manager"
+version = "1.0.0"
+description = "Desktop phonebook: numbers by campus, building and room, live search, number lifecycle and forwarding"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["PySide6-Essentials>=6.5"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Environment :: X11 Applications :: Qt",
+    "Environment :: Win32 (MS Windows)",
+    "Intended Audience :: System Administrators",
+    "Topic :: Communications :: Telephony",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.gui-scripts]
+phonebook-manager = "phonebook.app:main"
+
+[tool.setuptools]
+packages = ["phonebook", "phonebook.ui"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
